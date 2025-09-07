@@ -1,0 +1,30 @@
+# Sticky Notes Todo List – Project Spec
+
+## Objective
+Create a simple, user-friendly **Todo List web app** that uses only **HTML, CSS, and JavaScript**, styled as sticky notes with playful UI effects.
+
+## Core Requirements
+- Users can **add tasks**.
+- Users can **mark tasks as completed** (task turns green).
+- Users can **delete tasks**.
+- Tasks must **persist** in browser Local Storage.
+
+## UI/UX Design
+- Sticky note appearance:
+  - Soft pastel backgrounds
+  - Slight random rotations
+  - Soft drop shadows
+- Completed tasks:
+  - Light green background
+  - Straight rotation
+  - Line-through text
+- Minimal, modern input area with add button.
+
+## Constraints
+- No frameworks or external JS libraries.
+- Must work on modern browsers.
+- Clean separation of HTML, CSS, and JS files.
+
+## Deliverables
+- `index.html`, `style.css`, `script.js`, `README.md`
+- A fully functional and visually appealing Todo List.

@@ -1,0 +1,157 @@
+/* Base styles */
+body {
+  font-family: "Inter", sans-serif;
+  background: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 60px;
+  margin: 0;
+  color: #222;
+}
+
+/* App container */
+.app {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  max-width: 420px;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #111;
+}
+
+/* Input area */
+.input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#task-input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s;
+}
+
+#task-input:focus {
+  border-color: #4caf50;
+}
+
+#add-task {
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 12px;
+  background: #4caf50;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#add-task:hover {
+  background: #43a047;
+}
+
+/* Task list */
+#task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Sticky note effect for tasks */
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  position: relative;
+  background: #fff8b3; /* default sticky note color */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transform: rotate(-1deg); /* slight rotation */
+  transition: transform 0.2s ease, background 0.3s;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Alternate colors for variety */
+.task:nth-child(2n) {
+  background: #ffe6cc;
+  transform: rotate(1.5deg);
+}
+.task:nth-child(3n) {
+  background: #d9f7ff;
+  transform: rotate(-2deg);
+}
+.task:nth-child(4n) {
+  background: #e6ffd9;
+  transform: rotate(1deg);
+}
+
+.task:hover {
+  transform: scale(1.02) rotate(0deg);
+}
+
+/* Add smooth transitions to all tasks */
+.task {
+  transition: background 0.4s ease, transform 0.4s ease, opacity 0.3s ease;
+}
+
+/* Completed task style */
+.task.completed {
+  background: #d0f5d6 !important; /* soft light green */
+  transform: rotate(0deg); /* straighten out */
+  opacity: 0.95;
+}
+
+.task.completed span {
+  text-decoration: line-through;
+  color: #2e7d32;
+  font-weight: 500;
+}
+
+/* Buttons */
+.task button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+/* Complete button */
+.task .complete-btn {
+  color: #2e7d32;
+}
+.task .complete-btn:hover {
+  background: rgba(46, 125, 50, 0.1);
+}
+
+/* Delete button */
+.task .delete-btn {
+  color: #c62828;
+}
+.task .delete-btn:hover {
+  background: rgba(198, 40, 40, 0.1);
+}
